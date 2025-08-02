@@ -1,0 +1,10 @@
+name: AutoPickup
+version: 1.0
+main: com.suff.autopickup.AutoPickup
+api-version: 1.21
+Author: Suff
+commands:
+  autopickup:
+    description: Toggle automatic pickup of mined blocks
+    usage: /autopickup [on|off]
+    aliases: [ap]

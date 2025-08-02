@@ -1,0 +1,5 @@
+com\suff\autopickup\AutoPickup.class
+com\suff\autopickup\PlayerPreferences.class
+com\suff\listeners\BlockBreakListener.class
+com\suff\commands\ToggleAutoPickupCommand.class
+com\suff\commands\CommandManager.class
